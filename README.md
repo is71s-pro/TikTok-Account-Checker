@@ -12,8 +12,8 @@ This project is **available for purchase**. Contact for pricing and details.
 ## ✨ Features
 
 - Full TikTok login simulation (Android app emulation)
-- Auto slide captcha solver using OpenCV
-- Encrypted request signing (X-Gorgon, X-Argus, X-Ladon, X-Khronos)
+- Auto slide captcha solver
+- Encrypted request signing (latest TikTok algorithms)
 - HTTP/HTTPS proxy support with authentication
 - Multi-threaded for high speed checking
 - Result classification:
@@ -30,4 +30,14 @@ This project is **available for purchase**. Contact for pricing and details.
 
 ---
 
-## 📁 Project Structure
+## 📞 Contact
+
+For purchase inquiries:
+
+**Telegram:** [@is71s](https://t.me/is71s)
+
+---
+
+## ⚠️ Disclaimer
+
+This tool is for educational purposes only. The seller is not responsible for any misuse.
